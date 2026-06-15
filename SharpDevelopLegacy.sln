@@ -1,0 +1,131 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "AcessoDB1", "AcessoDB1\AcessoDB1.vbproj", "{FE80F1A7-CDF8-4E1B-A539-935BD4282AD5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		Data\Agenda.mdb = Data\Agenda.mdb
+		Data\Cadastro.mdb = Data\Cadastro.mdb
+		Data\Northwind.mdb = Data\Northwind.mdb
+	EndProjectSection
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "AcessoDados", "AcessoDados\AcessoDados.vbproj", "{5EDECC3D-3956-48A7-946C-B5540A79977C}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "FormsMDI", "FormsMDI\FormsMDI.vbproj", "{3223C354-5E09-4D85-ADBF-4DF07040A300}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "TesteADO", "TesteADO\TesteADO.vbproj", "{DFB11C6E-4D7A-493B-BBCC-136101522210}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Teste", "Teste\Teste.vbproj", "{A1D68561-3BCC-4B5B-858E-8BA601CE4A4A}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "CadastroClientesClass", "CadastroClientesClass\CadastroClientesClass.vbproj", "{0FCE8147-9DC5-4C07-A80F-4D6DA08D08FE}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Contatos", "Contatos\Contatos.vbproj", "{AE389612-ED0E-4588-8F41-58F628FF393F}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "HerdaControle", "HerdaControle\HerdaControle.vbproj", "{857668C9-00ED-468F-9292-29308CC7C838}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "MinhaAplicacaoWindows", "MinhaAplicacaoWindows\MinhaAplicacaoWindows.vbproj", "{C4876D17-00F1-4F99-8EF1-214851AAB32B}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "MinhaPrimeiraAplicacao", "MinhaPrimeiraAplicacao\MinhaPrimeiraAplicacao.vbproj", "{617F86CC-7F50-4B91-9B27-C528E3A45F48}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NavegadorSharp", "NavegadorSharp\NavegadorSharp.csproj", "{70C192AD-FB37-42F4-BCF1-BF2E8A68595A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE80F1A7-CDF8-4E1B-A539-935BD4282AD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE80F1A7-CDF8-4E1B-A539-935BD4282AD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE80F1A7-CDF8-4E1B-A539-935BD4282AD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE80F1A7-CDF8-4E1B-A539-935BD4282AD5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5EDECC3D-3956-48A7-946C-B5540A79977C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5EDECC3D-3956-48A7-946C-B5540A79977C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5EDECC3D-3956-48A7-946C-B5540A79977C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5EDECC3D-3956-48A7-946C-B5540A79977C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3223C354-5E09-4D85-ADBF-4DF07040A300}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3223C354-5E09-4D85-ADBF-4DF07040A300}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3223C354-5E09-4D85-ADBF-4DF07040A300}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3223C354-5E09-4D85-ADBF-4DF07040A300}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DFB11C6E-4D7A-493B-BBCC-136101522210}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFB11C6E-4D7A-493B-BBCC-136101522210}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFB11C6E-4D7A-493B-BBCC-136101522210}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFB11C6E-4D7A-493B-BBCC-136101522210}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1D68561-3BCC-4B5B-858E-8BA601CE4A4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1D68561-3BCC-4B5B-858E-8BA601CE4A4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1D68561-3BCC-4B5B-858E-8BA601CE4A4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1D68561-3BCC-4B5B-858E-8BA601CE4A4A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0FCE8147-9DC5-4C07-A80F-4D6DA08D08FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0FCE8147-9DC5-4C07-A80F-4D6DA08D08FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0FCE8147-9DC5-4C07-A80F-4D6DA08D08FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0FCE8147-9DC5-4C07-A80F-4D6DA08D08FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE389612-ED0E-4588-8F41-58F628FF393F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE389612-ED0E-4588-8F41-58F628FF393F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE389612-ED0E-4588-8F41-58F628FF393F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE389612-ED0E-4588-8F41-58F628FF393F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{857668C9-00ED-468F-9292-29308CC7C838}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{857668C9-00ED-468F-9292-29308CC7C838}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{857668C9-00ED-468F-9292-29308CC7C838}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{857668C9-00ED-468F-9292-29308CC7C838}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4876D17-00F1-4F99-8EF1-214851AAB32B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4876D17-00F1-4F99-8EF1-214851AAB32B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4876D17-00F1-4F99-8EF1-214851AAB32B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4876D17-00F1-4F99-8EF1-214851AAB32B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{617F86CC-7F50-4B91-9B27-C528E3A45F48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{617F86CC-7F50-4B91-9B27-C528E3A45F48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{617F86CC-7F50-4B91-9B27-C528E3A45F48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{617F86CC-7F50-4B91-9B27-C528E3A45F48}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70C192AD-FB37-42F4-BCF1-BF2E8A68595A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70C192AD-FB37-42F4-BCF1-BF2E8A68595A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70C192AD-FB37-42F4-BCF1-BF2E8A68595A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70C192AD-FB37-42F4-BCF1-BF2E8A68595A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E849C399-464B-4786-ABE5-18D6392EAF33}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 12
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://dev.azure.com/leandrown
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = AcessoDB1\\AcessoDB1.vbproj
+		SccProjectName1 = AcessoDB1
+		SccLocalPath1 = AcessoDB1
+		SccProjectUniqueName2 = AcessoDados\\AcessoDados.vbproj
+		SccProjectName2 = AcessoDados
+		SccLocalPath2 = AcessoDados
+		SccProjectUniqueName3 = FormsMDI\\FormsMDI.vbproj
+		SccProjectName3 = FormsMDI
+		SccLocalPath3 = FormsMDI
+		SccProjectUniqueName4 = TesteADO\\TesteADO.vbproj
+		SccProjectName4 = TesteADO
+		SccLocalPath4 = TesteADO
+		SccProjectUniqueName5 = Teste\\Teste.vbproj
+		SccProjectName5 = Teste
+		SccLocalPath5 = Teste
+		SccProjectUniqueName6 = CadastroClientesClass\\CadastroClientesClass.vbproj
+		SccProjectName6 = CadastroClientesClass
+		SccLocalPath6 = CadastroClientesClass
+		SccProjectUniqueName7 = Contatos\\Contatos.vbproj
+		SccProjectName7 = Contatos
+		SccLocalPath7 = Contatos
+		SccProjectUniqueName8 = HerdaControle\\HerdaControle.vbproj
+		SccProjectName8 = HerdaControle
+		SccLocalPath8 = HerdaControle
+		SccProjectUniqueName9 = MinhaAplicacaoWindows\\MinhaAplicacaoWindows.vbproj
+		SccProjectName9 = MinhaAplicacaoWindows
+		SccLocalPath9 = MinhaAplicacaoWindows
+		SccProjectUniqueName10 = MinhaPrimeiraAplicacao\\MinhaPrimeiraAplicacao.vbproj
+		SccProjectName10 = MinhaPrimeiraAplicacao
+		SccLocalPath10 = MinhaPrimeiraAplicacao
+		SccProjectUniqueName11 = NavegadorSharp\\NavegadorSharp.csproj
+		SccProjectName11 = NavegadorSharp
+		SccLocalPath11 = NavegadorSharp
+	EndGlobalSection
+EndGlobal
